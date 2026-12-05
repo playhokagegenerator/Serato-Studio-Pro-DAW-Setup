@@ -1,0 +1,21 @@
+{
+  "repo": "serato-studio-pro-daw-setup",
+  "product": "Serato Studio Pro DAW",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-139",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "serato-studio-pro-daw",
+    "serato-studio-pro-daw-windows",
+    "desktop-utility",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "unaflore.co",
+  "product_title": "Serato Studio Pro DAW Setup"
+}
